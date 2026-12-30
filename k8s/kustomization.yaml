@@ -4,10 +4,10 @@ kind: Kustomization
 images:
   - name: eventhub-app-web
     newName: 757460525156.dkr.ecr.eu-central-1.amazonaws.com/eventhub-app-web
-    newTag: "58a8eb6e6e18ba68c0ad5082ada20c6d24e5f8f9"
+    newTag: "43aa7d910e758938c8a347d08ce4f72efdccb510"
   - name: eventhub-app-api
     newName: 757460525156.dkr.ecr.eu-central-1.amazonaws.com/eventhub-app-api
-    newTag: "58a8eb6e6e18ba68c0ad5082ada20c6d24e5f8f9"
+    newTag: "43aa7d910e758938c8a347d08ce4f72efdccb510"
   - name: eventhub-app-backup
     newName: 757460525156.dkr.ecr.eu-central-1.amazonaws.com/eventhub-app-api
-    newTag: "58a8eb6e6e18ba68c0ad5082ada20c6d24e5f8f9"  
+    newTag: "43aa7d910e758938c8a347d08ce4f72efdccb510"

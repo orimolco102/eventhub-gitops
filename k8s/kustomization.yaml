@@ -4,7 +4,7 @@ kind: Kustomization
 images:
   - name: eventhub-app-web
     newName: 757460525156.dkr.ecr.eu-central-1.amazonaws.com/eventhub-app-web
-    newTag: "2a14200a1561232134ce173bf01f94ab41d4c0a8"
+    newTag: "58a8eb6e6e18ba68c0ad5082ada20c6d24e5f8f9"
   - name: eventhub-app-api
     newName: 757460525156.dkr.ecr.eu-central-1.amazonaws.com/eventhub-app-api
-    newTag: "2a14200a1561232134ce173bf01f94ab41d4c0a8"
+    newTag: "58a8eb6e6e18ba68c0ad5082ada20c6d24e5f8f9"

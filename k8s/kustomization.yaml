@@ -8,3 +8,6 @@ images:
   - name: eventhub-app-api
     newName: 757460525156.dkr.ecr.eu-central-1.amazonaws.com/eventhub-app-api
     newTag: "58a8eb6e6e18ba68c0ad5082ada20c6d24e5f8f9"
+  - name: eventhub-app-backup
+    newName: 757460525156.dkr.ecr.eu-central-1.amazonaws.com/eventhub-app-api
+    newTag: "58a8eb6e6e18ba68c0ad5082ada20c6d24e5f8f9"  
